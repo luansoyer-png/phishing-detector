@@ -1,0 +1,30 @@
+From: "Suporte Banco Seguro <suporte@bancoseguro.example>" <alerts@mail-verify-portal.invalid>
+Reply-To: harvest@external-drop.invalid
+Return-Path: <bounce@mailer-temp.invalid>
+To: cliente@empresa.example
+Subject: ACAO URGENTE: Conta suspensa - confirme sua senha agora
+Date: Wed, 02 Dec 2026 03:12:00 -0300
+Authentication-Results: mx.empresa.example; spf=fail; dkim=fail; dmarc=fail
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="BOUNDARY-PHISH-DEMO"
+
+--BOUNDARY-PHISH-DEMO
+Content-Type: text/html; charset="utf-8"
+
+<html>
+<body>
+  <p>Prezado cliente, sua <strong>conta sera bloqueada</strong> em 2 horas por atividade suspeita.</p>
+  <p>Clique aqui imediatamente e confirme sua senha para evite o bloqueio:</p>
+  <p><a href="http://198.51.100.45/login-verify">https://acesso.bancoseguro.example/verificar</a></p>
+  <p>Ou acesse nosso portal alternativo: <a href="https://bit.ly/demo-link-invalid">Atualizar cadastro</a></p>
+</body>
+</html>
+
+--BOUNDARY-PHISH-DEMO
+Content-Type: application/octet-stream; name="comprovante_fatura.pdf.exe"
+Content-Disposition: attachment; filename="comprovante_fatura.pdf.exe"
+Content-Transfer-Encoding: base64
+
+VEhJUyBJUyBBIERFTU8gVEVYVCBBVFRBQ0hNRU5UIE5PVCBBTiBFWEVDVVRBQkxF
+
+--BOUNDARY-PHISH-DEMO--
